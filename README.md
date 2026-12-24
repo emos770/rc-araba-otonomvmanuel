@@ -30,7 +30,9 @@ Telefondan Bluetooth ile sürülebilen, otonom modda ise engellerden kendi kaça
 <img width="1200" height="1600" alt="WhatsApp Image 2026-12-24 at 22 51 12" src="https://github.com/user-attachments/assets/3158601b-786c-4f78-87a3-edcf6b2b4a69" />
 <img width="1200" height="1600" alt="WhatsApp Image 2026-12-24 at 22 51 12 (1)" src="https://github.com/user-attachments/assets/eae1cbb9-fbd1-4485-9251-078c3cfd07bc" />
 
-## Video Yakında...
+## Video
+https://github.com/user-attachments/assets/66e2af88-fa8b-4536-9d20-d1497ff01ae5
+
 
 ## Geliştirici
 Emirhan Yeğenoğlu · [Web sitem](https://emirhanye.netlify.app/) · [GitHub](https://github.com/emos770)
